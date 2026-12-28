@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #F7F4EF;
+    color: #181716;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-image: radial-gradient(rgba(24, 23, 22, 0.045) 0.75px, transparent 0.75px);
+    background-size: 24px 24px;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.tabular-meta {
+  font-variant-numeric: tabular-nums;
+}
